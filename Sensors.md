@@ -68,4 +68,4 @@ Depth- 1,1/4"
 
 ![](https://lh3.googleusercontent.com/d75xfKe5Wkjvnpc26kwQNIflAhK56YnkfjnTnxHjPMjzTRGhOvYY99oCKbwyZboHwgOHZw=s137)
 
-http://www.electronicplus.com/content/ProductPage.asp?maincat=la&subcat=led
+http://files.andymark.com/am-2089a_DataSheet.pdf
