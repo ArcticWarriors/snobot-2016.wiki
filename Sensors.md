@@ -66,6 +66,8 @@ Width- 1"
 
 Depth- 1,1/4"
 
+Volts- 12 V
+
 ![](https://lh3.googleusercontent.com/d75xfKe5Wkjvnpc26kwQNIflAhK56YnkfjnTnxHjPMjzTRGhOvYY99oCKbwyZboHwgOHZw=s137)
 
 http://files.andymark.com/am-2089a_DataSheet.pdf
